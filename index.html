@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BornToHire</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>BornToHire</h1>
+    <nav>
+      <ul>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#candidates">Candidates</a></li>
+        <li><a href="#positions">Positions</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#reports">Reports</a></li>
+        <li><a href="#directory">Directory</a></li>
+        <li><a href="#settings">Settings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Dashboard -->
+    <section id="dashboard">
+      <h2>Dashboard</h2>
+      <div class="card-container" id="dashboard-cards"></div>
+    </section>
+
+    <!-- Candidate Management -->
+    <section id="candidates">
+      <h2>Candidate Management</h2>
+      <form id="candidate-form"></form>
+      <ul id="candidate-list"></ul>
+    </section>
+
+    <!-- Position Management -->
+    <section id="positions">
+      <h2>Position Management</h2>
+      <form id="position-form"></form>
+      <ul id="position-list"></ul>
+    </section>
+
+    <!-- Tech Tools Library -->
+    <section id="tools">
+      <h2>Tech Jargon Library</h2>
+      <div class="tools-grid" id="tools-grid"></div>
+    </section>
+
+    <!-- Reports -->
+    <section id="reports">
+      <h2>Reports</h2>
+      <button onclick="generateReport()">Generate Daily Report</button>
+      <pre id="report-output"></pre>
+    </section>
+
+    <!-- Directory -->
+    <section id="directory">
+      <h2>Recruiter Notes Directory</h2>
+      <form id="directory-form"></form>
+      <ul id="directory-list"></ul>
+    </section>
+
+    <!-- Settings -->
+    <section id="settings">
+      <h2>Settings</h2>
+      <form id="settings-form"></form>
+      <button onclick="signOut()">Sign Out</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
